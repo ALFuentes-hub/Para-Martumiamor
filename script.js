@@ -8,10 +8,6 @@ document.getElementById("btnNo").addEventListener("mouseover", function () {
 });
 
 document.getElementById("btnSi").addEventListener("click", function () {
-
-  // 🎶 Reproducir música
-  document.getElementById("musica").play();
-
   Swal.fire({
     position: "top-center",
     title: "Soy el hombre mas feliz del mundo🥰",
@@ -19,29 +15,6 @@ document.getElementById("btnSi").addEventListener("click", function () {
     timer: 1500,
   });
 
-  setTimeout(() => {
-    document.body.innerHTML = `
-      <div style="
-        display:flex;
-        justify-content:center;
-        align-items:center;
-        height:100vh;
-        flex-direction:column;
-        color:white;
-        font-family: 'Protest Riot', sans-serif;
-        text-align:center;
-        background: linear-gradient(135deg, #000000, #1a001a, #330033);
-      ">
-        <h1 style="font-size:50px;">💖 Te amo Martina 💖</h1>
-        <p style="font-size:25px; max-width:500px;">
-          Prometo hacerte feliz cada día,  
-          cuidarte, quererte y no soltarte nunca.  
-          Esto es solo el comienzo de algo increíble 💌
-        </p>
-      </div>
-    `;
-  }, 1600);
-});
   var parrafo = document.querySelector("#cuadroDialogo p");
   parrafo.textContent = "El inicio de una hermosa historia ha comenzado...";
   document.getElementById("btnNo").style.display = "none";
